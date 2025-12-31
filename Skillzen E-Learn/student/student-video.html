@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Player - SKILLZEN E-Learn</title>
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SKILLZEN</span>E-Learn
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../courses.html" class="nav-link">Courses</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <div class="student-account">
+                    <span class="student-name" id="studentName">Student</span>
+                    <button class="logout-btn">Logout</button>
+                </div>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Video Player -->
+    <section class="video-player-page">
+        <div class="container">
+            <div class="video-container">
+                <!-- Main Video Player -->
+                <div class="video-main">
+                    <div class="video-wrapper">
+                        <video id="mainVideo" >
+                            <source src="../assets/videos/video1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    
+                    <div class="video-controls">
+                        <div class="control-bar">
+                            <button id="playPauseBtn" class="play-pause">
+                                <i class="fas fa-pause"></i>
+                            </button>
+                            
+                            <div class="progress-section">
+                                <div class="time-display">
+                                    <span id="currentTime">0:00</span>
+                                    <span id="duration">0:00</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div id="progressBar" class="progress-bar"></div>
+                                    <div class="progress-handle"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="volume-control">
+                                <i class="fas fa-volume-up"></i>
+                                <input type="range" id="volumeSlider" min="0" max="100" value="100">
+                            </div>
+                        </div>
+                        
+                        <div class="secondary-controls">
+                            <button id="completionBtn" class="btn btn-success">
+                                <i class="fas fa-check-circle"></i> Mark as Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="video-info">
+                        <h2 id="videoTitle">Introduction to Web Development</h2>
+                        <div class="video-description">
+                            <p>This video introduces the fundamentals of web development. You'll learn about the core technologies that power the web: HTML for structure, CSS for styling, and JavaScript for interactivity.</p>
+                            <p>By the end of this lesson, you'll understand how these technologies work together to create modern websites and web applications.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Sidebar -->
+                <div class="video-sidebar">
+                    <h3>Course Videos</h3>
+                    <div class="video-list">
+                        <div class="video-item active">
+                            <div class="video-thumb">
+                                <img src="../assets/thumbnails/thumb1.jpg" alt="Video 1">
+                            </div>
+                            <div class="video-details">
+                                <h4>Introduction to Web Development</h4>
+                                <span class="video-duration">10:30</span>
+                            </div>
+                        </div>
+                        
+                        <div class="video-item">
+                            <div class="video-thumb">
+                                <img src="../assets/thumbnails/thumb2.jpg" alt="Video 2">
+                            </div>
+                            <div class="video-details">
+                                <h4>HTML & CSS Fundamentals</h4>
+                                <span class="video-duration">15:45</span>
+                            </div>
+                        </div>
+                        
+                        <div class="video-item">
+                            <div class="video-thumb">
+                                <img src="../assets/thumbnails/thumb3.jpg" alt="Video 3">
+                            </div>
+                            <div class="video-details">
+                                <h4>JavaScript Basics</h4>
+                                <span class="video-duration">20:15</span>
+                            </div>
+                        </div>
+                        
+                        <div class="video-item">
+                            <div class="video-thumb">
+                                <img src="../assets/thumbnails/thumb4.jpg" alt="Video 4">
+                            </div>
+                            <div class="video-details">
+                                <h4>Building Your First Website</h4>
+                                <span class="video-duration">18:20</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="completion-section">
+                        <div class="completion-text">
+                            Progress: 2/4 videos completed
+                            <div style="margin-top: 5px; font-size: 0.9em; color: var(--primary-color);">
+                                50% Complete
+                            </div>
+                        </div>
+                        
+                        <button id="certificateBtn" class="btn btn-primary certificate-btn" style="display: none;">
+                            <i class="fas fa-download"></i> Download Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>SKILLZEN</span><span style="color: white;">E-Learn</span>
+                    </a>
+                    <p>Master new skills and advance your career with our expert-led courses.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../courses.html">Courses</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                        <li><a href="../login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Data Science</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Learning St, Education City</li>
+                        <li><i class="fas fa-phone"></i> +91 9876543210</li>
+                        <li><i class="fas fa-envelope"></i> support@SKILLZEN elearn.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SKILLZEN E-Learn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/video-player.js"></script>
+</body>
+</html>
